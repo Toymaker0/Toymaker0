@@ -1,6 +1,6 @@
 # Hi, I'm Sree Vasanthan K
 
-Full Stack Engineer (2.5+ years) building web and mobile products with **React, React Native, Node.js and NestJS**, now focused on **Generative AI**: RAG apps, AI agents and MCP servers.
+Full Stack Engineer (3 + years) building web and mobile products with **React, React Native, Node.js and NestJS**, now focused on **Generative AI**: RAG apps, AI agents and MCP servers.
 
 - Currently: Full Stack Developer at **Sodisys**, Technopark
 - Previously: built a Health Information Management system used by 500+ clinical staff daily
